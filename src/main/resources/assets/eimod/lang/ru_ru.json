@@ -1,0 +1,67 @@
+{
+  "block.eimod.aluminium_block": "Алюминевый блок",
+
+
+  "item.eimod.diamond_earings": "Алмазные серьги",
+  "item.eimod.diamond_pedant": "Алмазный кулон",
+  "item.eimod.emerald_earings": "Изумрудные серьги",
+  "item.eimod.emerald_pedant": "Изумрудный кулон",
+  "item.eimod.ruby_earings": "Рубиновые серьги",
+  "item.eimod.ruby_pedant": "Рубиновый кулон",
+  "item.eimod.sapphire_earings": "Сапфировые серьги",
+  "item.eimod.sapphire_pedant": "Сапфировый кулон",
+
+  "item.eimod.energy_crystal": "Энергокристалл",
+
+  "item.eimod.aluminium_ingot": "Алюминевый слиток",
+  "item.eimod.bronze_ingot": "Бронзовый слиток",
+  "item.eimod.platinum_ingot": "Платиновый слиток",
+  "item.eimod.silver_ingot": "Серебряный слиток",
+  "item.eimod.steel_ingot": "Стальной слиток",
+  "item.eimod.tin_ingot": "Оловяный слиток",
+  "item.eimod.titanium_ingot": "Титановый слиток",
+
+  "item.eimod.coke_coal": "Коксовый уголь",
+  "item.eimod.ruby": "Рубин",
+  "item.eimod.sapphire": "Сапфир",
+
+  "item.eimod.raw_aluminium": "Рудный алюминий",
+  "item.eimod.raw_diamond": "Неогранённый алмаз",
+  "item.eimod.raw_emerald": "Неогранённый изумруд ",
+  "item.eimod.raw_platinum": "Руднаая платина",
+  "item.eimod.raw_ruby": "Неогранённый рубин",
+  "item.eimod.raw_sapphire": "Неогранённый сапфир",
+  "item.eimod.raw_silver": "Рудное серебро",
+
+  "item.eimod.bronze_axe": "Бронзовый топор",
+  "item.eimod.bronze_hoe": "Бронзовая мотыга",
+  "item.eimod.bronze_paxel": "Бронзовый паксель",
+  "item.eimod.broze_pickaxe": "Бронзовая кирка",
+  "item.eimod.bronze_shovel": "Бронзовая лопата",
+  "item.eimod.bronze_sword": "Бронзовый меч",
+  "item.eimod.diamond_paxel": "Алмазный паксель",
+  "item.eimod.enhanced_bow": "Усиленный лук",
+  "item.eimod.golden_paxel": "Золотой паксель",
+  "item.eimod.iron_paxel": "Железный паксель",
+  "item.eimod.netherite_paxel": "Незеритовый паксель",
+  "item.eimod.steel_axe": "Стальной топор",
+  "item.eimod.steel_hoe": "Стальная мотыга",
+  "item.eimod.steel_paxel": "Стальной паксель",
+  "item.eimod.steel_pickaxe": "Стальная кирка",
+  "item.eimod.steel_shovel": "Стальная лопата",
+  "item.eimod.steel_sword": "Стальной меч",
+  "item.eimod.titanium_axe": "Титановая лопата",
+  "item.eimod.titanium_hoe": "Титановая мотыга",
+  "item.eimod.titanium_paxel": "Титановый паксель",
+  "item.eimod.titanium_pickaxe": "Tитановая кирка",
+  "item.eimod.titanium_shovel": "Титановая лопата",
+  "item.eimod.titanium_sword": "Титановый меч",
+  
+  "item.eimod.crasher_bowl": "Молотильная чаша",
+
+
+  "creativetab.ei_accessories_tab": "EssentialIndustry: Аксессуары",
+  "creativetab.ei_energetics_tab": "EssentialIndustry: Энергетика",
+  "creativetab.ei_ingredients_tab": "EssentialIndustry: Ингредиенты",
+  "creativetab.ei_tools_tab": "EssentialIndustry: Инструменты"
+}

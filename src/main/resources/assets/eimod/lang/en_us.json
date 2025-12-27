@@ -1,0 +1,69 @@
+{
+  "block.eimod.aluminium_block": "Aluminium block",
+
+
+  "item.eimod.diamond_earings": "Diamond earings",
+  "item.eimod.diamond_pedant": "Diamond pedant",
+  "item.eimod.emerald_earings": "Emerald earings",
+  "item.eimod.emerald_pedant": "Emerald pedant",
+  "item.eimod.ruby_earings": "Ruby earings",
+  "item.eimod.ruby_pedant": "Ruby pedant",
+  "item.eimod.sapphire_earings": "Sapphire earings",
+  "item.eimod.sapphire_pedant": "Sapphire pedant",
+
+  "item.eimod.energy_crystal": "Energy crystal",
+
+  "item.eimod.aluminium_ingot": "Aluminium ingot",
+  "item.eimod.bronze_ingot": "Bronze ingot",
+  "item.eimod.platinum_ingot": "Platinum ingot",
+  "item.eimod.silver_ingot": "Silver ingot",
+  "item.eimod.steel_ingot": "Steel ingot",
+  "item.eimod.tin_ingot": "Tin ingot",
+  "item.eimod.titanium_ingot": "Titanium ingot",
+
+  "item.eimod.coke_coal": "Coke coal",
+  "item.eimod.ruby": "Ruby",
+  "item.eimod.sapphire": "Sapphire",
+
+  "item.eimod.raw_aluminium": "Raw aluminium ore",
+  "item.eimod.raw_diamond": "Rough diamond",
+  "item.eimod.raw_emerald": "Rough emerald",
+  "item.eimod.raw_platinum": "Raw platinum ore",
+  "item.eimod.raw_ruby": "Rough ruby",
+  "item.eimod.raw_sapphire": "Rough sapphire",
+  "item.eimod.raw_silver": "Raw silver ore",
+
+  "item.eimod.bronze_axe": "Bronze axe",
+  "item.eimod.bronze_hoe": "Bronze hoe",
+  "item.eimod.bronze_paxel": "Bronze paxel",
+  "item.eimod.broze_pickaxe": "Bronze pickaxe",
+  "item.eimod.bronze_shovel": "Bronze shovel",
+  "item.eimod.bronze_sword": "Bronze sword",
+  "item.eimod.diamond_paxel": "Diamond paxel",
+  "item.eimod.enhanced_bow": "Enhanced bow",
+  "item.eimod.golden_paxel": "Golden paxel",
+  "item.eimod.iron_paxel": "Iron paxel",
+  "item.eimod.netherite_paxel": "Netherite paxel",
+  "item.eimod.steel_axe": "Steel axe",
+  "item.eimod.steel_hoe": "Steel hoe",
+  "item.eimod.steel_paxel": "Steel paxel",
+  "item.eimod.steel_pickaxe": "Steel pickaxe",
+  "item.eimod.steel_shovel": "Steel shovel",
+  "item.eimod.steel_sword": "Steel sword",
+  "item.eimod.titanium_axe": "Titanium axe",
+  "item.eimod.titanium_hoe": "Titanium hoe",
+  "item.eimod.titanium_paxel": "Titanium paxel",
+  "item.eimod.titanium_pickaxe": "Titanium pickaxe",
+  "item.eimod.titanium_shovel": "Titanium shovel",
+  "item.eimod.titanium_sword": "Titanium sword",
+  
+  "item.eimod.crasher_bowl": "Crasher bowl",
+
+
+
+  "creativetab.ei_accessories_tab": "EssentialIndustry: Accessories",
+  "creativetab.ei_blocks_tab": "EssentialIndustry: Blocks",
+  "creativetab.ei_energetics_tab": "EssentialIndustry: Energetics",
+  "creativetab.ei_ingredients_tab": "EssentialIndustry: Ingredients",
+  "creativetab.ei_tools_tab": "EssentialIndustry: Tools"
+}
